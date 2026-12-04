@@ -61,7 +61,6 @@ jobs:
           build-args: |
             VERSION=${{ github.ref_name }}
             CAPTCHA_RUNTIME=1
-          build-args: VERSION=${{ github.ref_name }}
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
